@@ -1,0 +1,109 @@
+
+
+.parent a{
+    width: 100px;
+    height: 20px;
+    color: white;
+    background-color: blue;
+    margin: 50px ;
+    border-radius: 15%;
+    font-size: 25px;
+    padding: 60px;
+}
+.box {
+    width: 600px;
+    height: 600px;
+    background-color:white;
+    margin: 150px auto;
+    position: relative;
+    transition: .5s;
+}
+.box:hover {
+    transform: rotate(45deg);
+}
+
+.ong {
+    width: 300px;
+    height: 300px;
+    background-color: yellow;
+    border-top-left-radius: 100% ;
+    position:absolute ;
+    bottom:  50%;
+    left: 150px;
+    transform: translate(-50%);  
+    box-shadow: 4px 5px 10px 3px #333;  
+    
+}
+.qol {
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    border-bottom-left-radius: 100% ;
+    position:absolute ;
+    top:  50%;
+    left: 225px;
+    transform: translate(-50%);  
+    box-shadow: 4px 5px 10px 3px #333; 
+    transition: 1s;
+}
+.box:hover .qol{
+    transform: rotate(-45deg);
+   
+    bottom:  70px ;
+}
+.chap {
+    width: 350px;
+    height:350px;
+    background-color:red;
+    border-top-right-radius:100% ;
+    position:absolute ;
+    bottom:  50%;
+    right: 130px;
+    transform: translate(50%); 
+    box-shadow: 4px 5px 10px 3px #333;   
+}
+.old {
+    width: 350px;
+    height: 350px;
+    background-color: yellow;
+    border-bottom-right-radius: 100%;
+    position:absolute ;
+    top:  50%;
+    right: 130px;
+    transform: translate(50%);   
+    box-shadow: 4px 5px 10px 3px #333; 
+}
+.min {
+    width: 300px;
+    height:300px;
+    background-color:white ;
+    border-top-right-radius:100% ;
+    position:absolute ;
+    bottom: 100%;
+    right: 200px;
+    transform: translate(50%);    
+    box-shadow: 4px 5px 10px 3px #333;
+}
+.yul{
+    width: 300px;
+    height:300px;
+    background-color:wheat ;
+    border-bottom-right-radius:100% ;
+    position:absolute ;
+    top:  0%;
+    right: 200px;
+    transform: translate(50%);    
+    box-shadow: 4px 5px 10px 3px #333;
+}
+.sar{
+    width: 80px;
+    height:80px;
+    background-color:black ;
+    border-radius:50% ;
+    position:absolute ;
+    top:  36%;
+    right: 43%;
+    transform: translate(50%); 
+    z-index: 5;   
+    box-shadow: 4px 5px 10px 3px #333;
+}
